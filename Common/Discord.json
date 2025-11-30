@@ -1,0 +1,31 @@
+{
+  "AuthKey": "****",
+  "Servers": [
+    {
+      "Id": 1179834093677068431,
+      "Name": "RUSTS NEW [FATE]"
+    }
+  ],
+  "Channels": [
+    {
+      "Id": 1179834094234898445,
+      "Name": "GENERAL"
+    },
+    {
+      "Id": 1179834254704783460,
+      "Name": "ANNOUNCEMENTS"
+    },
+    {
+      "Id": 1179834347080138824,
+      "Name": "CHANGE LOGS"
+    },
+    {
+      "Id": 1182913241559613510,
+      "Name": "RUST SERVER CONSOLE"
+    },
+    {
+      "Id": 1183134597886787684,
+      "Name": "RUST SERVER CHAT"
+    }
+  ]
+}
